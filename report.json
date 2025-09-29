@@ -1,0 +1,40 @@
+[
+    {
+        "CloudResourceItem": {
+            "id": 1,
+            "name": "VM1",
+            "size": "large",
+            "region": "us-east"
+        },
+        "IacResourceItem": {
+            "id": 1,
+            "name": "VM1",
+            "size": "large",
+            "region": "us-east"
+        },
+        "State": "Match",
+        "ChangeLog": []
+    },
+    {
+        "CloudResourceItem": {
+            "id": 2,
+            "name": "DB1",
+            "size": "medium",
+            "region": "us-west"
+        },
+        "IacResourceItem": {
+            "id": 2,
+            "name": "DB1",
+            "size": "small",
+            "region": "us-west"
+        },
+        "State": "Modified",
+        "ChangeLog": [
+            {
+                "KeyName": "size",
+                "CloudValue": "medium",
+                "IacValue": "small"
+            }
+        ]
+    }
+]

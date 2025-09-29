@@ -1,0 +1,16 @@
+# Virtual environment
+venv/
+
+# Bytecode
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Local IDE settings
+.vscode/
+
+# Environment files
+.env
+

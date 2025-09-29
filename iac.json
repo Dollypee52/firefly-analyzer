@@ -1,0 +1,6 @@
+[
+    { "id": 1, "name": "VM1", "size": "large", "region": "us-east" },
+    { "id": 2, "name": "DB1", "size": "small", "region": "us-west" },
+    { "id": 3, "name": "Cache1", "size": "tiny", "region": "eu-central" }
+  ]
+  
